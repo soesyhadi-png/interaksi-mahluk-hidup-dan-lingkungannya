@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Ekosistem Kebun Raya Bogor — IPA Kelas 7",
+  "description": "Media pembelajaran interaktif berbasis gamifikasi dan simulasi slider aktivitas tentang interaksi makhluk hidup dan lingkungan di Kebun Raya Bogor bersama Doctor Soesy Sri Wulandari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
